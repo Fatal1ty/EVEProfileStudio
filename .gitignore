@@ -31,3 +31,6 @@ core_user_*.dat
 core_char_*.dat
 EVE-recovery-*/
 /.local/
+
+# IDE
+.idea

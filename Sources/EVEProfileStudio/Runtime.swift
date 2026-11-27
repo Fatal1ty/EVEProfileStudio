@@ -139,7 +139,7 @@ final class StudioModel: ObservableObject {
             self.store = store
             catalog = try store.catalog()
             if demo {
-                try createDemo()
+                catalog = try StudioDemo.seed(in: store)
             } else if catalog.profilePath == nil {
                 let ccp = support.appendingPathComponent("CCP/EVE", isDirectory: true)
                 let candidates = ProfileIO.discover(in: ccp)
@@ -326,22 +326,5 @@ final class StudioModel: ObservableObject {
         pending = store.hasPendingOperation
         bundles = try store.bundles()
         history = try store.history()
-    }
-
-    private func createDemo() throws {
-        let folder = appRoot.appendingPathComponent("Mock_tranquility/settings_Default", isDirectory: true)
-        try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
-        try updateProfile(folder)
-        let a = Pilot(characterID: "9000000001", accountID: "10001", name: "Aster Vale", accountLabel: "Main")
-        let b = Pilot(characterID: "9000000002", accountID: "10002", name: "Nova Dusk", accountLabel: "Alt")
-        let c = Pilot(characterID: "9000000003", accountID: "10002", name: "Iona Vex", accountLabel: "Alt")
-        for pilot in [a, b, c] {
-            try Data("demo-account-\(pilot.accountID)".utf8).write(to: folder.appendingPathComponent(SettingsKind.account.filename(id: pilot.accountID)))
-            try Data("demo-character-\(pilot.id)".utf8).write(to: folder.appendingPathComponent(SettingsKind.character.filename(id: pilot.id)))
-        }
-        catalog.pilots = [a, b, c]
-        let store = try useStore()
-        try store.saveCatalog(catalog)
-        for name in ["MacBook", "iPad", "KyuconG27P"] { try store.capture(name, pilot: a, from: profile(), idle: {}) }
     }
 }

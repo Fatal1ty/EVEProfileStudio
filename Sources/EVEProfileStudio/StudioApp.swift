@@ -182,7 +182,7 @@ struct StudioView: View {
         } else if model.pilots.isEmpty {
             setupCard(icon: "person.crop.rectangle.stack", title: model.t("Add Your First Pilot"), detail: model.t("The setup compares files before and after a single EVE session and suggests a pilot and account to link."), button: model.t("Add Pilot…"), enabled: model.canWrite) { model.panel = .register }
         } else if model.bundles.isEmpty {
-            setupCard(icon: "square.stack", title: model.t("Save Your First Bundle"), detail: model.t("Choose a configured pilot and give the bundle a name, such as MacBook or KyuconG27P."), button: model.t("Save from Default"), enabled: model.canWrite) { model.panel = .capture(nil) }
+            setupCard(icon: "square.stack", title: model.t("Save Your First Bundle"), detail: model.t("Choose a configured pilot and give the bundle a name, such as MacBook or External Display."), button: model.t("Save from Default"), enabled: model.canWrite) { model.panel = .capture(nil) }
         }
         bundleGrid(target: nil)
     }
@@ -298,9 +298,8 @@ struct StudioView: View {
 
     private func iconForBundle(_ name: String) -> String {
         let key = name.lowercased()
-        if key.contains("ipad") { return "ipad" }
         if key.contains("book") { return "laptopcomputer" }
-        if key.contains("g27") || key.contains("monitor") { return "display" }
+        if key.contains("display") || key.contains("monitor") { return "display" }
         return "square.stack"
     }
 }
@@ -344,7 +343,13 @@ struct PilotPortrait: View {
         .accessibilityHidden(true)
         .task(id: pilot.id) {
             image = nil
-            guard !demo, let bytes = await EVECharacterService.portrait(id: pilot.id, cache: cache), !Task.isCancelled else { return }
+            let bytes: Data?
+            if demo {
+                bytes = StudioDemo.portraitData(characterID: pilot.id)
+            } else {
+                bytes = await EVECharacterService.portrait(id: pilot.id, cache: cache)
+            }
+            guard let bytes, !Task.isCancelled else { return }
             image = NSImage(data: bytes)
         }
     }

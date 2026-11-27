@@ -28,7 +28,7 @@
 "Character File" = "Файл персонажа";
 "Check whose settings will be replaced." = "Проверьте, чьи настройки будут заменены.";
 "Choose Files Manually" = "Выбрать файлы вручную";
-"Choose a configured pilot and give the bundle a name, such as MacBook or KyuconG27P." = "Выберите настроенного пилота и задайте имя бандла, например MacBook или KyuconG27P.";
+"Choose a configured pilot and give the bundle a name, such as MacBook or External Display." = "Выберите настроенного пилота и задайте имя бандла, например MacBook или External Display.";
 "Choose a local settings_Default folder." = "Выберите локальную папку settings_Default.";
 "Choose settings_Default for Tranquility. The app does not change launcher settings." = "Выберите папку settings_Default для Tranquility. Приложение не меняет настройки лаунчера.";
 "Choose the settings_Default folder for Tranquility." = "Выберите папку settings_Default для Tranquility.";
@@ -72,7 +72,7 @@
 "Not a regular, nonempty file: %@. Symbolic links are not supported." = "Необычный или пустой файл: %@. Символические ссылки не поддерживаются.";
 "OK" = "ОК";
 "One changed pair was found. Check that it matches the correct pilot and account." = "Найдена одна изменившаяся пара. Проверьте, что это нужный пилот и аккаунт.";
-"Optional, e.g. Alt 1" = "Необязательно, например Alt 1";
+"Optional, e.g. Account A" = "Необязательно, например Account A";
 "Other linked pilots: %@." = "Другие привязанные пилоты: %@.";
 "Pilot" = "Пилот";
 "Pilot %@" = "Пилот %@";

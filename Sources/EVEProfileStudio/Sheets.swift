@@ -98,7 +98,7 @@ struct RegisterSheet: View {
                 TextField(model.t("Pilot Name"), text: $characterName, prompt: Text(model.t("Look up in ESI or enter manually")))
                 if waitingName { ProgressView().controlSize(.small) }
             }
-            TextField(model.t("Account Label"), text: $accountLabel, prompt: Text(model.t("Optional, e.g. Alt 1")))
+            TextField(model.t("Account Label"), text: $accountLabel, prompt: Text(model.t("Optional, e.g. Account A")))
         }
         if let current = model.pilot(characterID), current.accountID != accountID, !accountID.isEmpty {
             labelBanner(model.t("This pilot is already linked to account %@. Confirming replaces the local link.", current.accountID), icon: "arrow.triangle.swap", color: .orange)

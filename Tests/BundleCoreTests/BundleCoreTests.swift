@@ -69,7 +69,7 @@ final class BundleCoreTests: XCTestCase {
     func testSameAccountChangesOnlySelectedCharacterWhenAccountMatches() throws {
         let f = try Fixture()
         defer { f.cleanup() }
-        let bundle = try f.capture("iPad", pilot: f.b)
+        let bundle = try f.capture("External Display", pilot: f.b)
         let before = try f.profile.scan()
         _ = try f.store.apply(bundle, to: f.sibling, in: f.profile, idle: {})
         let after = try f.profile.scan()
@@ -98,9 +98,9 @@ final class BundleCoreTests: XCTestCase {
         defer { f.cleanup() }
         let original = try f.capture(" MacBook ")
         try f.put("different", .character, f.a.id)
-        _ = try f.capture("KyuconG27P")
+        _ = try f.capture("External Display")
         let reopened = try StudioStore(root: f.store.root)
-        XCTAssertEqual(Set(try reopened.bundles().map(\.name)), ["MacBook", "KyuconG27P"])
+        XCTAssertEqual(Set(try reopened.bundles().map(\.name)), ["MacBook", "External Display"])
         _ = try reopened.apply(original, to: f.b, in: f.profile, idle: {})
         XCTAssertEqual(try f.raw(.character, f.b.id), "main-char")
         XCTAssertEqual(try f.raw(.character, f.a.id), "different")
@@ -113,7 +113,7 @@ final class BundleCoreTests: XCTestCase {
         defer { f.cleanup() }
         let bundle = try f.capture()
         XCTAssertThrowsError(try f.store.apply(bundle, to: f.b, in: f.profile, idle: { throw Failure.idleRequired }))
-        XCTAssertThrowsError(try f.store.capture("iPad", pilot: f.a, from: f.profile, idle: { throw Failure.idleRequired }))
+        XCTAssertThrowsError(try f.store.capture("External Display", pilot: f.a, from: f.profile, idle: { throw Failure.idleRequired }))
         XCTAssertFalse(f.store.hasPendingOperation)
         XCTAssertEqual(try f.raw(.account, f.b.accountID), "alt-user")
         XCTAssertEqual(try f.raw(.character, f.b.id), "alt-char")

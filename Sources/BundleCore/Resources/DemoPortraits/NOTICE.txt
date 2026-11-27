@@ -1,0 +1,22 @@
+EVE Online demo portraits
+
+The bundled portraits are in-game assets from the EVE Image Server. The demo
+shows them next to fictional pilot and account labels. The portrait artwork is
+not part of the project's MIT license.
+
+© 2014 CCP hf. All rights reserved. "EVE", "EVE Online", "CCP", and all
+related logos and images are trademarks or registered trademarks of CCP hf.
+
+This material is used with limited permission of CCP Games.
+No official affiliation or endorsement by CCP Games is stated or implied.
+
+Image sources:
+character-1.jpg: https://images.evetech.net/characters/2112625428/portrait?size=128
+character-2.jpg: https://images.evetech.net/characters/2116442670/portrait?size=128
+character-3.jpg: https://images.evetech.net/characters/2118421377/portrait?size=128
+
+Image Server documentation:
+https://developers.eveonline.com/docs/services/image-server/
+
+CCP Developer License Agreement:
+https://developers.eveonline.com/license-agreement
