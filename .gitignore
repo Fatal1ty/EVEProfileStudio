@@ -1,0 +1,33 @@
+# Swift Package Manager and Xcode build products
+/.build/
+/DerivedData/
+/build/
+/dist/
+/.swiftpm/security/
+*.xcresult/
+*.xcarchive/
+*.dSYM/
+*.app/
+
+# Per-user Xcode settings (shared schemes and Package.resolved stay tracked)
+xcuserdata/
+*.xcuserstate
+
+# macOS metadata and generated release archives
+.DS_Store
+._*
+/EVE-Profile-Studio-macOS-source*.zip
+
+# Local environment overrides
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Local EVE settings and recovery exports
+settings_*/
+core_user_*.dat
+core_char_*.dat
+EVE-recovery-*/
+/.local/

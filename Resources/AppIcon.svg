@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title">
+  <title id="title">EVE Profile Studio app icon</title>
+  <defs>
+    <path id="tile" d="M 512 87 C 732 87 813 87 875 149 C 937 211 937 292 937 512 C 937 732 937 813 875 875 C 813 937 732 937 512 937 C 292 937 211 937 149 875 C 87 813 87 732 87 512 C 87 292 87 211 149 149 C 211 87 292 87 512 87 Z"/>
+    <linearGradient id="graphite" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#34404A"/>
+      <stop offset=".48" stop-color="#1D2832"/>
+      <stop offset="1" stop-color="#10171E"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2=".68" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#82929D" stop-opacity=".67"/>
+      <stop offset=".52" stop-color="#485760" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#182229" stop-opacity=".75"/>
+    </linearGradient>
+    <linearGradient id="backPlate" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#445964"/>
+      <stop offset="1" stop-color="#202C36"/>
+    </linearGradient>
+    <linearGradient id="frontBorder" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#7FF6E0"/>
+      <stop offset=".52" stop-color="#55CBBE"/>
+      <stop offset="1" stop-color="#33877F"/>
+    </linearGradient>
+    <linearGradient id="frontPlate" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#1B3A41"/>
+      <stop offset="1" stop-color="#0F222A"/>
+    </linearGradient>
+    <linearGradient id="widePane" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#8AF8E6"/>
+      <stop offset=".5" stop-color="#5EE0CE"/>
+      <stop offset="1" stop-color="#3BADAC"/>
+    </linearGradient>
+    <linearGradient id="narrowPane" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#4E9C9F"/>
+      <stop offset="1" stop-color="#316568"/>
+    </linearGradient>
+  </defs>
+
+  <use href="#tile" transform="translate(0 13)" fill="#02060A" opacity=".3"/>
+  <use href="#tile" fill="url(#graphite)" stroke="url(#rim)" stroke-width="5"/>
+
+  <!-- Quiet rear card: a saved copy, not another window in the foreground. -->
+  <rect x="229" y="269" width="433" height="351" rx="55" fill="#071017" opacity=".37"/>
+  <rect x="228" y="253" width="432" height="348" rx="55" fill="#5D7480"/>
+  <rect x="239" y="264" width="410" height="326" rx="44" fill="url(#backPlate)"/>
+  <path d="M 293 317 H 562" fill="none" stroke="#788F99" stroke-opacity=".65" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- The larger teal layout is the focal point at Dock sizes. -->
+  <rect x="339" y="377" width="459" height="392" rx="62" fill="#080E14" opacity=".47"/>
+  <rect x="338" y="362" width="458" height="383" rx="59" fill="url(#frontBorder)"/>
+  <rect x="351" y="375" width="432" height="357" rx="46" fill="url(#frontPlate)"/>
+  <path d="M 399 436 H 487" fill="none" stroke="#81EBDA" stroke-width="18" stroke-linecap="round"/>
+  <rect x="391" y="480" width="121" height="208" rx="23" fill="url(#narrowPane)"/>
+  <rect x="535" y="480" width="208" height="208" rx="23" fill="url(#widePane)"/>
+</svg>
