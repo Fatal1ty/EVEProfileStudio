@@ -1,6 +1,6 @@
 # EVE Profile Studio
 
-A local macOS 14+ utility built with SwiftUI and AppKit. Save the account and character settings files as a named bundle, then apply it to any linked pilot in `settings_Default`. Names like `MacBook`, `iPad`, and `KyuconG27P` label snapshots in the app, not new launcher profiles.
+A local macOS 14+ utility built with SwiftUI and AppKit. Save the account and character settings files as a named bundle, then apply it to any linked pilot in `settings_Default`. Names like `MacBook` and `External Display` label snapshots in the app, not new launcher profiles.
 
 ## Build and run on Mac
 
