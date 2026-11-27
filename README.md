@@ -38,13 +38,6 @@ The demo shows three pilots across two accounts. Click any screenshot to open th
 
 ## Quick start
 
-```mermaid
-flowchart LR
-    A["Source pilot"] -->|"Save from Default"| B["Named bundle"]
-    B -->|"Apply to Default"| C["Destination pilot"]
-    C -.->|"Back up existing files before writing"| D["History and Restore"]
-```
-
 1. **Connect `Default`.** Back up the whole `settings_Default` folder in Finder before the first real transfer ([CCP’s profile backup guide](https://support.eveonline.com/hc/en-us/articles/5885278408860-Profile-Manager)). Quit every EVE client, then quit the launcher with `⌘Q`. The app connects automatically if it finds exactly one matching folder. Otherwise, use **Connect Default…** to select it.
 2. **Link your pilots.** Choose **Add Pilot** and take a pre-launch snapshot. Launch just one pilot with the `Default` profile, enter the game, then quit the game and launcher. Back in the app, choose **Compare** and confirm the suggested account and character files. Repeat for the destination pilot.
 3. **Save a bundle.** Choose **Save from Default**, pick your configured pilot, and name the bundle. Saving a bundle does not change EVE’s files.
